@@ -1,0 +1,793 @@
+{
+	"ReverseCategorys": false,
+	"ShowPrivateWorld": false,
+	"Categorys": [
+		{
+			"Category": "おすすめ！",
+			"Worlds": [
+				{
+					"ID": "wrld_f0af0c41-6ed8-4e79-92a8-1ddd382e78bb",
+					"Name": "青天霹靂（夕）",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "以前アップロードしたワールド「青天霹靂」の夕方バージョンです！BGM˸resonance of time／written by˸のる 様",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_5ac1eb74-1888-4552-9aab-6f2b6f19ac8e",
+					"Name": "Half empty",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "風をつかまえたんだ",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_7871a918-db00-4b3d-80a5-c6570be69773",
+					"Name": "青は高く、青は遠く",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "赦されぬ色を尚愛した",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_603b0786-4501-42a2-b696-daf2bc3f1baa",
+					"Name": "Boat Inn",
+					"RecommendedCapacity": 14,
+					"Capacity": 14,
+					"Description": "Boat Inn",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_1bef6f76-7fbd-4d9c-a717-42f68e615329",
+					"Name": "SALON․",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "初制作のワールドです。 ご歓談や写真撮影に必要なものなどを揃えておりますので、ごゆっくりとお過ごしください。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_c4e61164-c854-42d3-a70c-17d0d68a141b",
+					"Name": "Space Colony ＂Island-4＂",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "恒星間航行用の密閉型スペースコロニーです。 ⁄Created by S_ASAGIRI⁄⁄コライダーまわりの不具合を修正",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "Chill",
+			"Worlds": [
+				{
+					"ID": "wrld_34b605c8-a56f-49e7-ae4f-a4d3601c25e5",
+					"Name": "Reflect on My Origins",
+					"RecommendedCapacity": 12,
+					"Capacity": 16,
+					"Description": "植物とバイクと珈琲を音楽にのせて",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "world/wrld_6da6ee43-0697-4861-a4bb-9d2c96136b05",
+					"Name": "",
+					"RecommendedCapacity": 0,
+					"Capacity": 0,
+					"Description": "",
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_56beaed1-ae15-442d-a6c6-cea8f99fe4f4",
+					"Name": "Dazzling․",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "鳥籠の中は案外落ち着くかもしれない",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "world/wrld_eda2b55e-9f7e-402c-b3ce-af7eac14bd4d",
+					"Name": "",
+					"RecommendedCapacity": 0,
+					"Capacity": 0,
+					"Description": "",
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_f0af0c41-6ed8-4e79-92a8-1ddd382e78bb",
+					"Name": "青天霹靂（夕）",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "以前アップロードしたワールド「青天霹靂」の夕方バージョンです！BGM˸resonance of time／written by˸のる 様",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_4eee4965-abed-4e99-b070-b2d10b30d84d",
+					"Name": "路地裏の隠れ家 - Alley Hiding Spot",
+					"RecommendedCapacity": 12,
+					"Capacity": 24,
+					"Description": "巨大な都市と小さな隠し部屋、過去作リメイクです。 USBを集めると外に出られます update˸ switchが2仕様になりました ｜ chill room․ bed ⁄ pen ⁄ video ⁄ image ⁄ mirror ｜",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_dd591661-fd26-4a69-9b9e-57bad1756465",
+					"Name": "空際の住処",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "雲の上、崖の先に建つ 静かで落ち着いたチルワールド。 チル、雑談、作業、V睡など、 特に用途を限定せず、なんにでも使える空間として作っています。 高所にありながら、 黒を基調に緑を取り入れた、目にやさしい落ち着いた内装。 一人でも、フレンドとでも、 長く滞在できる居場所として使ってもらえたら嬉しいです。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_f0ac361a-2934-4c2b-991e-bfba87dee1a8",
+					"Name": "幽世の月 -反魂蝶-",
+					"RecommendedCapacity": 8,
+					"Capacity": 32,
+					"Description": "Border of Life",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_e83db87c-0940-4232-b651-d9c5f634fd3f",
+					"Name": "Baspirium バスピリウム",
+					"RecommendedCapacity": 24,
+					"Capacity": 24,
+					"Description": "サカバンバスピスが泳いでいるワールドです",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_0bb59b7a-a50e-4a3e-bd21-28a0849dd020",
+					"Name": "Water",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "Room ․ Deep inside the water 2025․02 ⁄ 音楽のプレイヤーが動くようになりました。The music player now works․",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_d12096fe-37a0-40ef-b07f-9dedb3328aa7",
+					"Name": "resumcur",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "Unit761 ⁄⁄BGM ˸ espoir by uytrere",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_7b5d6275-e654-4838-b614-21568ddf5a08",
+					"Name": "琥珀色ウェーブレット ~Amber Wavelet ＂Kohaku_iro＂~",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "寝息が聞こえるほど近くに、猫の温もり。あなただけのスイートルーム。HashTag ＃Kohaku_iro3D",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_22b02b92-dda7-4d4b-86ff-249e8b6ca244",
+					"Name": "BOTANICA-Moonlit-",
+					"RecommendedCapacity": 36,
+					"Capacity": 36,
+					"Description": "月明かりに照らされた雲海上の家『BOTANICA』夜バージョン（VRC Light Volumes対応） 1階にはカフェスペース、2階にはベッドと動画視聴用のソファ。外に庭もあります。入口横のスイッチで椅子のsit判定切替、軽量化のための各種エフェクト切替が可能。メニュー呼出はVR˸左トリガー2回⁄Desktop˸Tキー です。 ---QvPen、UnyStylus、イベントカレンダー（2階）、imagePad、YamaPlayer、Joinログ・通知、明るさ調整、アラーム、FlipCamera など ーーーーBOTANICA night version․ 1st floor˸ cafe space․ 2nd floor˸ video player and bed․ The button next to the entrance toggles the seats․ To pull up the menu tablet‚ double click the left trigger in VR or press T on desktop․",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_d4a2adc5-0eb0-4462-8128-dbb59478f71f",
+					"Name": "overcast",
+					"RecommendedCapacity": 8,
+					"Capacity": 8,
+					"Description": "光と影が柔らかい日",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_b305d7f6-84f2-4687-8a25-ae8b35030a08",
+					"Name": "終点の住処 Last Station Home",
+					"RecommendedCapacity": 24,
+					"Capacity": 42,
+					"Description": "Trains no longer run in this world․․․ At the final stop‚ a wagon remains‚ quietly turned into a warm‚ cozy home․ Sit down‚ rest for a while‚ and enjoy the view~ この世界では、もう列車は走りません․․․終点に残された貨車は、静かな住まいになりました。少し腰を下ろして、景色を楽しんでください～ Happy Birthday Kaoru ≺3 YamaPlayer‚ VRC Light Volumes‚ ImagePad‚ QVPen‚ Youtube Search‚ RBS Sleepkit ＆ ＋＋＋",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_603b0786-4501-42a2-b696-daf2bc3f1baa",
+					"Name": "Boat Inn",
+					"RecommendedCapacity": 14,
+					"Capacity": 14,
+					"Description": "Boat Inn",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_9a3e5092-10cb-4f8b-9371-10a36136fb07",
+					"Name": "タマハコ",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "ホムワとか、話し合いの場にどうぞ。 何となくで作ったワールドです。",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_0bb59b7a-a50e-4a3e-bd21-28a0849dd020",
+					"Name": "Water",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "Room ․ Deep inside the water 2025․02 ⁄ 音楽のプレイヤーが動くようになりました。The music player now works․",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_16d18a70-f0ce-4c7e-9dd5-b2b2d0e83758",
+					"Name": "LLOOK COLONY",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "COLONY",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_34b605c8-a56f-49e7-ae4f-a4d3601c25e5",
+					"Name": "Reflect on My Origins",
+					"RecommendedCapacity": 12,
+					"Capacity": 16,
+					"Description": "植物とバイクと珈琲を音楽にのせて",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_e7804a7e-9e09-4ec9-bada-2470d89ca0ef",
+					"Name": "東雲風船 - SHINONOME BALLOON -",
+					"RecommendedCapacity": 20,
+					"Capacity": 50,
+					"Description": "明け方の空を旅する熱気球のワールドです。 「新しい世界に踏み出すときの高揚や不安、祈りのような想いを抱えて、熱を宿した気球は、風を感じながら夜明けの空を静かに昇っていきます。」",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_ffc088ae-90df-439b-bc66-0003f8f3f6a7",
+					"Name": "town of connection",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "causal relationship",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_5bd2a824-75c0-4b41-bfe8-ca5b02809e91",
+					"Name": "あの春を忘れない",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "春ワールドです。最初は冬ですがテーブルの光ってる本をuseするとちょっとした演出しながら春になります。冬に戻すには本棚の本をuseしてください。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_0be7d74d-0109-4b8b-a272-ebd2990ca6a7",
+					"Name": "Wordless",
+					"RecommendedCapacity": 10,
+					"Capacity": 20,
+					"Description": "大切なことは言葉にならない。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_298e6593-9ec7-4216-b2d0-80aefc739541",
+					"Name": "修学旅行の夜-先生見回りギミック付き-",
+					"RecommendedCapacity": 4,
+					"Capacity": 6,
+					"Description": "先生の監視をかいくぐって雑談に花を咲かせよう！ 先生の見回り中に照明をつけていたり動画を流していたらアウト！廊下でしばらく反省しよう！",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "Escape Room Puzzle",
+			"Worlds": [
+				{
+					"ID": "wrld_c9b1166e-7b15-4400-b23f-c76cff2ba336",
+					"Name": "脱出ゲーム「人生逆転クルーズからの脱出」",
+					"RecommendedCapacity": 4,
+					"Capacity": 8,
+					"Description": "あなたは、余興「人生逆転クルーズ」をクリアし、残りの人生を遊んで過ごすことができるのか！？⁄ 制限時間60分 ⁄ グローバル動作 ⁄ 途中参加不可 ＃VRC_人生逆転",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_181a13de-7061-4dce-8a48-2392a047bc70",
+					"Name": "Escape The Lodge",
+					"RecommendedCapacity": 3,
+					"Capacity": 10,
+					"Description": "脱出ゲームとUdon Graphの練習用に作ったワールドです。プレイ時間の目安は1時間くらいです。完全クリアも目指してみてね！",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_330231ad-731b-4e48-b177-ade4b2075a6e",
+					"Name": "Endpoint",
+					"RecommendedCapacity": 2,
+					"Capacity": 8,
+					"Description": "［ A connection of sorts․․․ ］ ［Global Synced ＆ late join friendly］ ［Private instance is recommended for the best experience］ ［For optimal progression‚ have only one person operate the board］ ［v1․3］",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_4d223ef5-f089-42d2-a799-7c56e003eded",
+					"Name": "Gallery of Perspectives",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "［Playtime˸ 1 hour］ By IgbarVonSquid‚ aurycat‚ and KitKat․ Music by xCirrex",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_b244b119-2497-4bdb-b239-cd47884e3c5a",
+					"Name": "脱出ゲーム「殺人レストランからの脱出」",
+					"RecommendedCapacity": 12,
+					"Capacity": 24,
+					"Description": "爆弾の仕掛けられた部屋から脱出せよ！⁄制限時間60分⁄途中入場不可",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_4d223ef5-f089-42d2-a799-7c56e003eded",
+					"Name": "Gallery of Perspectives",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "［Playtime˸ 1 hour］ By IgbarVonSquid‚ aurycat‚ and KitKat․ Music by xCirrex",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_7d732fc4-00ac-4980-ae69-c0f897822096",
+					"Name": "CLOCK BACK",
+					"RecommendedCapacity": 6,
+					"Capacity": 12,
+					"Description": "日本語話者向けの脱出ワールドです。時を戻す時計を使って謎を解き進めましょう。制限時間６０分／１～４人推奨",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_fdf18729-0888-4af6-846f-3b3abbfb1cfc",
+					"Name": "謎解き_四方向謎",
+					"RecommendedCapacity": 24,
+					"Capacity": 32,
+					"Description": "エンディングは全4つ⁄基本的にはヒントあり（一部例外あり）⁄想定プレイ時間˸トゥルーエンドまで80～120分＋おまけ30～60分（謎解き得意な方ならもっと早いかも） ⁄難易度˸ふつう～やや難しい（ヒントを見れば簡単）⁄BGM˸「GHOST_02․LIFE of VIRTUAL」ハサキトオル様（＠27hasaki）",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_330231ad-731b-4e48-b177-ade4b2075a6e",
+					"Name": "Endpoint",
+					"RecommendedCapacity": 2,
+					"Capacity": 8,
+					"Description": "［ A connection of sorts․․․ ］ ［Global Synced ＆ late join friendly］ ［Private instance is recommended for the best experience］ ［For optimal progression‚ have only one person operate the board］ ［v1․3］",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "MusiVideo&Live",
+			"Worlds": [
+				{
+					"ID": "wrld_3dcabc45-b66b-4d38-abaa-d2922ca4d678",
+					"Name": "Beyond a bit - 想像のちょっと先へ",
+					"RecommendedCapacity": 64,
+					"Capacity": 64,
+					"Description": "＂From a seed's dream‚ tailes unravel․ Stars and lives blossom beyond our reach․＂ Created by team˸beyond_a_bit․ Member˸ EstyOctober‚ AYANO_TFT‚ sabakichi‚ わか⁄Waka123‚ wata23‚ yuki hata",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_8bbb6f61-61cf-4243-a58e-2000f2740e2b",
+					"Name": "よるとうげ -Yorutouge-",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "-星くんが誘うKikuo音楽体験世界- （Hoshikun invites you into the world of Kikuo music experiences） -この夜をこえよう。 高揚し、入り込み、溶かし、振り返り、ぐちゃぐちゃになりながら、 何度でもこの夜をこえよう。-Beyond the night․ Uplifting‚ immersing‚ melting‚ looking back‚ messing up․ Beyond the night again and again․ ＃よるとうげ ＃yorutouge",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_174340b7-4a99-4c30-96f6-f517c7d2f28d",
+					"Name": "星降る海【超かぐや姫！（非公式）】",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "超かぐや姫！ 星降る夜のOfficialMVの再現ワールド！ ミニライブチケット探してみてください！ 写真沢山とれるようにしておいたので、楽しんでください！ Super Kaguya-himeǃ Step into the recreated world of the official Hoshifuru Yoru MVǃ Try searching for the mini live tickets hidden around the worldǃ Weve made plenty of photo spots for you‚ so have fun and enjoy capturing lots of memoriesǃ 3Dモデルを作ってる方々へ、感謝です。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_f5967aba-3e4c-4f8f-b992-c8962b97de33",
+					"Name": "［VRMV］37․2°C",
+					"RecommendedCapacity": 8,
+					"Capacity": 16,
+					"Description": "My 4th Particle live world․ Music˸ 37․2°C - K1UCH1 feat․Lunon",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "Museum",
+			"Worlds": [
+				{
+					"ID": "wrld_aa3990ff-7cd7-4ab0-be12-f91e735d7023",
+					"Name": "omochi museum",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "omochi museum˸ An exhibition of interactive user interface design experiments",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_e4b6c5d2-ec46-460a-9dca-045bb78ee5c9",
+					"Name": "Gogh Gallery ゴッホ展",
+					"RecommendedCapacity": 32,
+					"Capacity": 64,
+					"Description": "This is a fan-made world showcasing 62 works by the artist Vincent van Gogh․__画家フィンセント・ファン・ゴッホの作品62点を展示したファンワールドです。すべての作品にキャプションを添えており、どなたでも気軽にお楽しみいただけます。本ワールドをフィンセントの命日に捧ぐ__Each artwork is accompanied by a caption‚ making the exhibition accessible and enjoyable for everyone․To Van Gogh‚ on the anniversary of his passing‚ I dedicate this world․",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "private"
+				},
+				{
+					"ID": "wrld_b5ed19cb-cf04-481c-833a-9833138ff668",
+					"Name": "VR宇宙博物館コスモリア Cosmoria［EN ⁄ JP ⁄ KR ⁄ zh-CN ⁄ zh-TW］",
+					"RecommendedCapacity": 25,
+					"Capacity": 50,
+					"Description": "【COSMORIA˸ VR Museum of Space】［EN ⁄ JP ⁄ KR ⁄ zh-CN ⁄ zh-TW］",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_708b2410-d941-4e60-af20-c5d56b4d3c06",
+					"Name": "Exhibition˸ EXFLAT",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "イラストレーターshi-roが紡いできた絵の世界をシームレスに体感できる展示ワールド。 様々なコンセプトを持った美しい空間を全身で体験しよう。 ＃EXFLAT",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_783a14df-c07f-4f79-8085-e75bf165d4fd",
+					"Name": "企画展 風景の静けさへの問いかけ",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "Shop",
+			"Worlds": [
+				{
+					"ID": "wrld_07ccb9e7-d5cc-4983-b7b4-6a3a160e0283",
+					"Name": "はるさめ雑貨店-アトリエ＆ギャラリー-",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "VRChatの海の底から、不思議なアイテムをお届けする「＃はるさめ雑貨店」のギャラリーワールドです。 ほぼすべての商品を展示してあります。また、店長の作業環境を再現したところやチルスペースなんかもあります。ぜひぜひ訪れてみてください。 Booth˸ https˸⁄⁄harusamenozakka․booth․pm⁄ ギミック付き商品はアバターを想定したものなので本ワールドでは動きません。 フィズボーンもアバター限定なので動きません。 詳しくは動画をご覧ください。",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "GAME",
+			"Worlds": [
+				{
+					"ID": "wrld_f557959f-6fde-4164-be36-31f1d40bb9a5",
+					"Name": "Zombie Survival",
+					"RecommendedCapacity": 10,
+					"Capacity": 40,
+					"Description": "v3․4｜日本語対応しました｜New BOSS RUSH Modeǃ｜Defeat hordes of zombies to surviveǃ They grow stronger‚ but you may increase your odds using new weapons‚ upgrades and perks․ Updates are posted in our Discord˸ syN4hGsB27",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_f133a53f-72ab-4ced-a690-40e5d638dd42",
+					"Name": "Kurohige kiki ippatu",
+					"RecommendedCapacity": 15,
+					"Capacity": 30,
+					"Description": "黒ひげ危機一髪一発ネタ",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_06c991da-951b-4ca5-b7d2-e3f5a9839e28",
+					"Name": "Outrun",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "Can you outrun a sniper? Models ＆ textures by Chim-Cham⁄Legends․ Inspired by the Roblox experience ＂The Tower＂․",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_97a05df7-86de-4bf4-bd26-24dacedd50ce",
+					"Name": "Trash Compactor",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "A sequel to Meat Grinder ＆ Thermal Treatment․ Survive high-velocity props thrown by a fellow player on unstable platforms․ Models ＆ textures by Chim-Cham‚ voice cameo by Legends․",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": true
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_5992ac87-4df8-4fb5-8a6c-e29688135aca",
+					"Name": "Into the Unknown",
+					"RecommendedCapacity": 60,
+					"Capacity": 80,
+					"Description": "FloatLab Industries˸ Experimental Tower A",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_c6b6c1fa-ed05-46eb-a148-38655c64b8e4",
+					"Name": "Meat Grinder",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "Inspired by Gmod's Slope gamemode‚ climb to the top while dodging high speed projectilesǃ Holoport is not supported․ Updated to SDK 3ǃ",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		},
+		{
+			"Category": "写真撮影",
+			"Worlds": [
+				{
+					"ID": "wrld_9efcd3d0-8dfa-4324-b4f3-0cf44fa6eed8",
+					"Name": "Morpho Reverie",
+					"RecommendedCapacity": 16,
+					"Capacity": 32,
+					"Description": "Liminal Photography world․․․撮影ブース、6種類のポスプロ切り替え、リミナル、ベッドルーム フォトスペースとベッドルームはテレビをUseするとテレポートできます（眩しかったらナイトモード入れてください）",
+					"Platform": {
+						"PC": true,
+						"Android": false,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				},
+				{
+					"ID": "wrld_151d93d1-e917-4643-a97b-e459775b12c8",
+					"Name": "Rooftop Canvas",
+					"RecommendedCapacity": 24,
+					"Capacity": 48,
+					"Description": "誰かが描いたキャンバスの中にお邪魔するワールドです。最初も含めて4枚の絵があります。 Quest対応ですが見えるものは少し異なります。This is a world where you are intruding into a canvas that someone else has painted․ There are 4 paintings including the first one․ The world corresponds to Quest‚ but what you see is a little different․⁄⁄効果音：ポケットサウンド https˸⁄⁄pocket-se․info⁄",
+					"Platform": {
+						"PC": true,
+						"Android": true,
+						"iOS": false
+					},
+					"ReleaseStatus": "public"
+				}
+			]
+		}
+	],
+	"Roles": [
+		
+	]
+}
